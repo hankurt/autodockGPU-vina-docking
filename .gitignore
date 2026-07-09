@@ -1,0 +1,22 @@
+# --- OS / editor junk ---
+.DS_Store
+*~
+
+# --- Docking run outputs ---
+*.dlg
+*.glg
+*.gpf
+*.dpf
+*.map
+*.fld
+*.xyz
+*.pdbqt
+*_out.pdbqt
+vina_*.log
+box_*.txt
+
+# --- Structures ---
+*.pdb
+
+# keep committed VMD templates:
+!*.tcl
