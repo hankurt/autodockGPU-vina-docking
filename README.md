@@ -1,4 +1,4 @@
-# AutoDock / Vina binding-site docking
+# AutoDock-GPU / Vina binding-site docking
 
 Scripts to dock a ligand into a receptor with **AutoDock** (GPU / AutoGrid) or
 **AutoDock Vina**, using a binding-site box derived from the pocket, and to
